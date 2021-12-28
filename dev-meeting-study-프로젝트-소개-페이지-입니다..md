@@ -1,0 +1,1 @@
+![](https://github.com/xonic789/meeting-study/blob/develop/readme_image/logo_out_book.6971cc16.png)
